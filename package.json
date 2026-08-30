@@ -1,0 +1,13 @@
+{
+  "name": "pakistani-cnic-formatter-aroma",
+  "version": "1.0.1",
+  "description": "",
+  "main": "cnic.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Aroma Areej",
+  "license": "ISC",
+  "type": "commonjs"
+}
